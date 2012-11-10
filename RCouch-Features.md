@@ -1,4 +1,4 @@
 This pages collect documentation about RCOUCH features.
 
 
-- [Cors](Cors) 
+- How to use [Cross-Origin Resource Sharing (CORS)](CORS) 
