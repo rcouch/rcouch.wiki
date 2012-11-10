@@ -4,6 +4,7 @@ By supporting CORS functionality, a RCouch instance can accept direct connection
 
  * dev list [[http://markmail.org/message/wzdge2nb3xkaqzlk|announcement]] from @benoitc
  * JIRA [[https://issues.apache.org/jira/browse/COUCHDB-431]]
+ * Origin source: http://wiki.apache.org/couchdb/CORS
 
 ## Features
 
@@ -144,7 +145,7 @@ This image is from the excellent [[http://www.html5rocks.com/en/tutorials/cors/|
  * [[https://developer.mozilla.org/En/Server-Side_Access_Control]]
  * [[https://developer.mozilla.org/en-US/docs/Same_origin_policy_for_JavaScript]]
 
-== Client-side CORS support and usage ==
+## Client-side CORS support and usage
 
  * [[http://caniuse.com/cors]] covers browser support
  * [[http://www.html5rocks.com/en/tutorials/cors/]] has a nice example
