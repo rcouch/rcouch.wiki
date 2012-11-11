@@ -13,8 +13,7 @@ Getting view changes will be done on the URL `/<db>/_changes?filter=_view&view=<
 
 This handler is replacing the current one in CouchDB and is using real view results.
 
-In extension to the [view query](http://rcouch.org/docs/api/design.html#querying-views-and-indexes), and [changes](http://rcouch.org/docs/changes.html) parameters the following may be used:
-
+In extension to the **[view query](http://rcouch.org/docs/api/design.html#querying-views-and-indexes), and [changes](http://rcouch.org/docs/changes.html) parameters** the following may be used:
 
 - `view_filter`: a filter function getting the doc. This function can be written in any languages defined in the language property of the design document and supported by the view server. The filter is just like any _changes filter functions and is placed in the filters property of the design document.
 
