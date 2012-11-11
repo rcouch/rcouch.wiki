@@ -2,4 +2,4 @@ Welcome to the rcouch wiki!
 
 
 - [Apache Couchdb documentation](http://rcouch.org/docs/)
-- [Howto](howto) ? 
+- [RCOUCH Features](RCOUCH-Features)
