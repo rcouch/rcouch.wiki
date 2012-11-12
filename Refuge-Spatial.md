@@ -1,5 +1,12 @@
 This is a spatial extension for Rcouch based on Geocouch.
 
+Features:
+
+- Index GEOJSON geometries
+- Bounding Box search
+- k-nearest-neighbour (KNN) queries
+- lists functions
+
 ## Usage
 
 Create a database:
