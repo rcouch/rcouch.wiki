@@ -1,6 +1,6 @@
 This is a spatial extension for Rcouch based on Geocouch.
 
-Features:
+**Features**:
 
 - Index GEOJSON geometries
 - Bounding Box search
