@@ -3,6 +3,7 @@ While [Apache CouchDB](http://couchdb.apache.org) allows you to validate update 
 Like `validate_doc_update`, the  function `validate_doc_read` validate if the document can be read by the current user.
 
 ex:
+
     function(doc, userCtx) {
         if ((typeof doc.name !== 'undefined') && (doc.name != userCtx.name)) {
             throw({unauthorized: doc.name + ' cannnot read ' + doc._id});
