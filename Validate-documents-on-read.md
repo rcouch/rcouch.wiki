@@ -12,4 +12,4 @@ ex:
 
 will allow the current user to only read the documents where the properties name is the name of the user.
 
->> **Note**: admins can always read the documents.
+> **Note**: admins can always read the documents.
