@@ -95,7 +95,7 @@ Calculate a replication id for this replication task
 > **note**: when reading changes make sure the doc we receive has an id. if not
 >ignore it. (some versions of couchdb had a bug)
 
-###3. on change:
+###3. on change
 
 <code>
     find missing on target:
