@@ -1,16 +1,10 @@
-# The couchdb replication
+The replication algorithm in pseudo code.
 
-
-## Algorithm:
-
-### Goal
-
-
+## Goal
 
 ## The replication algorithm in details
 
-
-Pseudo-code extracted from the couch_replicator application in rcouch 0.6.1
+Pseudo-code extracted from the [couch_replicator](https://github.com/refuge/couch_core/tree/master/apps/couch_replicator) application in [rcouch](http://rcouch.org).
 
 ###0. start
 
@@ -79,8 +73,8 @@ Calculate a replication id for this replication task
 
 </code>
 
-> note: the replicator try to find old checkpoint documents by testing the old
-> document id is then chaning to new id?
+> note: Does the replicator try to find old checkpoint documents by testing the old
+> document id is, then changing to new id?
 
 ###2. read changes on source since StartSeq
 
@@ -166,16 +160,12 @@ Calculate a replication id for this replication task
 
 ###5. update state
 
-Once the documents are stored on the target, the state is update. The
+Once the documents are stored on the target, the state is updated. The
 checkpoint will be updated with this state at the given interval
 
 ###6. listen on other changes
 
 If the replication is continuous, wait for other changes.
-
-
-
-
 
 ## How to calculate a replication ID?
 
@@ -184,7 +174,7 @@ detcted using the replicaton ID.
 
 The current version of the replication ID is calculated following such rules:
 
-
+<code>
     base = [node uuid, src uri, target uri]
 
     if property "filter"
@@ -195,7 +185,7 @@ The current version of the replication ID is calculated following such rules:
             base = base + [code, query_params)
 
     repid = hex(md5(base))
-
+</code>
 
 Node UUID; string generated on first couchdb start and stored on the `uuid`
 key of the [couchdb] section in `local.ini`. Actually can be anything that
@@ -229,7 +219,7 @@ this replication:
 ## Store a checkpoint document
 
 A checkpoint document is a local document stored both on source and target on a
-given internal. **This interval is actually fixed in source of CouchDB at
+given interval. **This interval is actually fixed in source of CouchDB at
 5000ms.**
 
 The checkpoint document keeps current state of the replication and allows us
