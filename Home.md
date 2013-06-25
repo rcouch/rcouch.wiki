@@ -35,7 +35,7 @@ http://www.erlang.org/doc/apps/reltool/) and [rebar](https://github.com/rebar/re
 
 - [Write-only databases](Write-only-databases) - Only admins and some readers are able to read a database.
 
-- [Filter returned fields in changes results](wiki/couch_changes) 
+- [Filter returned fields in changes results](wiki/Couch-changes#filter-fields-in-included-doc-when-returned-from-a-_changes) 
 
 - Some [Optimisations and internal changes](wiki/Source-Code-Changes) in the source code. This changes has been added upon the time to fix issues or optimize some processing based on the user and customers feedback.
 
