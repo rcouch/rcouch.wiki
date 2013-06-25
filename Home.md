@@ -37,6 +37,8 @@ http://www.erlang.org/doc/apps/reltool/) and [rebar](https://github.com/rebar/re
 
 - [Filter returned fields in changes results](wiki/Couch-changes#filter-fields-in-included-doc-when-returned-from-a-_changes) 
 
+- [Improved logging](wiki/logging) - new logging system using Lager with more granularity in logs
+
 - Some [Optimisations and internal changes](wiki/Source-Code-Changes) in the source code. This changes has been added upon the time to fix issues or optimize some processing based on the user and customers feedback.
 
 - [Custom extensions](wiki/Custom-Extensions) - It is easy to add custom extensions to your build using the rcouch system. Extensions built-in for rcouch are [_random_docs](wiki/couch_randomdocs) and [_db_updates](wiki/couch_dbupdates). Some others extensions are available in the [refuge projects](http://github.com/refuge).
