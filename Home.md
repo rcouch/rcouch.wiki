@@ -22,8 +22,8 @@ Rcouch works with the R15x and R16x versions of [Erlang](http://www.erlang.org).
 
 Installation is pretty simple. Just run the command line:
 
-   $ make
-   $ make rel
+    $ make
+    $ make rel
 
 and it will generate an rcouch folder in rel/rcouch. This release is fully relocatable, so you can put it where you want on your system.
 
