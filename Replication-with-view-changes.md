@@ -25,7 +25,8 @@ Design doc:
     } 
 
 
-replication doc: 
+replication doc:
+
     { 
        "source": "testdb", 
        "target": "testdb1", 
