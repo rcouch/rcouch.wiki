@@ -45,7 +45,6 @@ Also couchdb has been remaned to `couch` like it should be.
 
 couch_core have the following dependencies:
 
-Applications in detail:
 - [lager](http://github.com/basho/lager) - Logging (replace couch_log)
 - [oauth](http://github.com/refuge/erlang-oauth)
 - [ibrowse](http://github.com/refuge/ibrowse) - HTTP client
@@ -54,6 +53,9 @@ Applications in detail:
 - [jiffy](http://github.com/refuge/jiffy.git) - JSON parsing
 - [gproc](http://github.com/esl/gproc)
 - [ranch](http://github.com/refuge/ranch) - TCP/SSL acceptors pool
+
+
+couch_core applications in detail:
 
 ### couch
 
