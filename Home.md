@@ -22,7 +22,7 @@ Rcouch works with the R15x and R16x versions of [Erlang](http://www.erlang.org).
 
 Main changes from Apache CouchDB are:
 
-- [Refactoring of the codebase](refactoring) with a new release system based on [Erlang reltools](
+- [Refactoring of the codebase](wiki/refactoring) with a new release system based on [Erlang reltools](
 http://www.erlang.org/doc/apps/reltool/) and [rebar](https://github.com/rebar/rebar), a separations of the applications allowing more custumisations and an improved statibiliy of CouchDB (better supervision). With this refactoring A release can be fully relocatable and is statically linked.
 
 - [View changes](wiki/View-Changes) - Rcouch offers you the possibility to get incremental view changes (ie using the `changes` API over a view index. View changes can be filtered using a javascript function or using the view parameters (you can get view changes for a key or a range).
