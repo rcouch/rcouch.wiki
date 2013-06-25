@@ -43,14 +43,25 @@ Compared to Apache CouchDB you can notice that main applications have been moved
 
 Also couchdb has been remaned to `couch` like it should be. 
 
+couch_core have the following dependencies:
+
 Applications in detail:
+- [lager](http://github.com/basho/lager) - Logging (replace couch_log)
+- [oauth](http://github.com/refuge/erlang-oauth)
+- [ibrowse](http://github.com/refuge/ibrowse) - HTTP client
+- [mochiweb](http://github.com/refuge/mochiweb) - HTTP server library
+- [snappy](http://github.com/refuge/snappy-erlang.git) - Compression
+- [jiffy](http://github.com/refuge/jiffy.git) - JSON parsing
+- [gproc](http://github.com/esl/gproc)
+- [ranch](http://github.com/refuge/ranch) - TCP/SSL acceptors pool
 
 ### couch
 
 The supervision tree has been changed:
 
 - applications and main servers are now launched by the release or the supervisor trees and aren't set any more in the ini file.
-- couch s now a real [OTP application](http://www.erlang.org/doc/man/application.html) that can be started via your own Erlang application as a result that the boot is significantly cleaner than the one you have in Apache CouchDB and process are really supervised.
+- couch is now a real [OTP application](http://www.erlang.org/doc/man/application.html) that can be started via your own Erlang application as a result that the boot is significantly cleaner than the one you have in Apache CouchDB and process are really supervised.
+
 
 ### couch_httpd
 
@@ -147,4 +158,3 @@ rcouch ship the couch_core with the following extensions:
 - erica: a console tools to help you to manage and build your couchapps
 
 rcouch also allows you to build your on packages files.
-
