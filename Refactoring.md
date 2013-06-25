@@ -9,7 +9,7 @@ One of the goal of rcouch is to provide an embedable version of Apache CouchDB i
 
 Both sources code repositories are built using [rebar](http://github.com/rebar/rebar), an Erlang build tool that makes it easy to compile and test Erlang applications, port drivers and releases.
 
-In rcouch only a make file (bsd or gnu makefile) is needed to build a release, and no autotools are only used in dependencies (ICU and Spidermonkey)
+In rcouch only a makefile (bsd or gnu makefile) is needed to build a release, and autotools are only used in dependencies (ICU and Spidermonkey)
 
 ## couch_core
 
