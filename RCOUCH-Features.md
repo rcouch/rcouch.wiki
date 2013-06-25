@@ -6,4 +6,4 @@ This pages collect documentation about RCOUCH features.
 - [Validate documents on read](Validate-documents-on-read) -  Validate if the document can be read by the current user.
 - [Refuge Spatial](Refuge-Spatial) - spatial extension for Rcouch
 - [_random_doc](RandomDoc) - Fetch a random document in a database
-- [_db_updates(couch_dbupdates) - Receive all databases events from an instance
+- [_db_updates](couch_dbupdates) - Receive all databases events from an instance
