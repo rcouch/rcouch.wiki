@@ -6,8 +6,9 @@ The replication filter name is `view`. (like in Apache CouchDb except that it wi
 
 ### Example of usage:
 
-Design doc: 
-   { 
+Design doc:
+ 
+    { 
        "_id": "_design/test", 
        "views": { 
            "by_owner": { 
@@ -21,11 +22,11 @@ Design doc:
            "seq_indexed": true, 
            "include_deleted": true 
        } 
-   } 
+    } 
 
 
 replication doc: 
-   { 
+    { 
        "source": "testdb", 
        "target": "testdb1", 
        "filter": "_view", 
@@ -33,4 +34,4 @@ replication doc:
            "view": "test/by_owner", 
            "key": "user3000" 
        } 
-   } 
+    } 
