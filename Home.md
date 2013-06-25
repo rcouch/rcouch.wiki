@@ -33,7 +33,7 @@ http://www.erlang.org/doc/apps/reltool/) and [rebar](https://github.com/rebar/re
 
 - [Validate documents on read](wiki/Validate-documents-on-read) -  Validate if the document can be read by the current user.
 
-- [Write-only databases](Write-only-databases) - Only admins and some readers are able to read a database.
+- [Write-only databases](wiki/Write-only-databases) - Only admins and some readers are able to read a database.
 
 - [Filter returned fields in changes results](wiki/Couch-changes#filter-fields-in-included-doc-when-returned-from-a-_changes) 
 
