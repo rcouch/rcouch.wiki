@@ -11,6 +11,7 @@ Instead of using a driver, couchdb is using a [NIF](http://www.erlang.org/doc/tu
 - Backport from BigCouch that changes the behaviour of couch_server to 
   be more performant as well as be more robust under heavyload. 
 - Simplify the authentication cache. 
+- [Jiffy](http://github.com/davisp/jiffy) from @davisp is replacing ejson to parse JSON,
 
 ## changes in couch_httpd
 
