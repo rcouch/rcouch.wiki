@@ -25,7 +25,15 @@ Main changes from Apache CouchDB are:
 - [Refactoring of the codebase](refactoring) with a new release system based on [Erlang reltools](
 http://www.erlang.org/doc/apps/reltool/) and [rebar](https://github.com/rebar/rebar), a separations of the applications allowing more custumisations and an improved statibiliy of CouchDB (better supervision). With this refactoring A release can be fully relocatable and is statically linked.
 
-- [View changes](wiki/View-Changes) - 
+- [View changes](wiki/View-Changes) - Rcouch offers you the possibility to get incremental view changes (ie using the `changes` API over a view index. View changes can be filtered using a javascript function or using the view parameters (you can get view changes for a key or a range).
+
+- [View-based replication](wiki/Replication-with-view-changes) - You can incrementally replication your document using a view to filter them. This replication is based on the view changes
+
+- [Include deleted documents in view results](wiki/View-Deleted-Documents) 
+
+- Some [Optimisations and internal changes](wiki/Source-Code-Changes) in the source code. This changes has been added upon the time to fix issues or optimize some processing based on the user and customers feedback.
+
+- [Custom extensions](wiki/Custom-Extensions) - It is easy to add custom extensions to your build using the rcouch system. Extensions built-in for rcouch are [_random_docs](couch_randomdocs) and [_db_updates](couch_db_updates). Some others extensions are available in the [refuge projects](http://github.com/refuge).
 
 # Hacking docs
 
