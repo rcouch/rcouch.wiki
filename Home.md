@@ -31,7 +31,7 @@ http://www.erlang.org/doc/apps/reltool/) and [rebar](https://github.com/rebar/re
 
 - [Include deleted documents in view results](wiki/View-Deleted-Documents)
 
-- [Validate documents on read](Validate-documents-on-read) -  Validate if the document can be read by the current user.
+- [Validate documents on read](wiki/Validate-documents-on-read) -  Validate if the document can be read by the current user.
 
 - [Write-only databases](Write-only-databases) - Only admins and some readers are able to read a database.
 
