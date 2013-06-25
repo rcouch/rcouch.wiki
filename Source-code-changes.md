@@ -1,4 +1,4 @@
-The couch_core in rcouch  has the following changes from Apache CouchDB:
+Apart changes documented in the [refactoring](refactoring) page, the couch_core in rcouch  has the following changes from Apache CouchDB:
 
 ## couch_collate nif
 
