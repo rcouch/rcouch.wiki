@@ -18,6 +18,19 @@ Coming support:
 
 Rcouch works with the R15x and R16x versions of [Erlang](http://www.erlang.org).
 
+# Installation 
+
+Installation is pretty simple. Just run the command line:
+
+   $ make
+   $ make rel
+
+and it will generate an rcouch folder in rel/rcouch. This release is fully relocatable, so you can put it where you want on your system.
+
+To create package for your system run make package . For now we build packages for OSX, Debian, Redhat & Solaris.
+
+More info on the [Installation](wiki/Installation) page.
+
 # Changes from Apache CouchDB
 
 Main changes from Apache CouchDB are:
