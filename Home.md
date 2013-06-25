@@ -40,7 +40,7 @@ http://www.erlang.org/doc/apps/reltool/) and [rebar](https://github.com/rebar/re
 
 - [View changes](wiki/View-Changes) - Rcouch offers you the possibility to get incremental view changes (ie using the `changes` API over a view index. View changes can be filtered using a javascript function or using the view parameters (you can get view changes for a key or a range).
 
-- [View-based replication](wiki/Replication-with-view-changes) - You can incrementally replication your document using a view to filter them. This replication is based on the view changes
+- [View-based replication](wiki/Replication-with-view-changes) - You can incrementally replicate your documents using a view to filter them. This replication is based on the view changes
 
 - [Include deleted documents in view results](wiki/View-Deleted-Documents)
 
