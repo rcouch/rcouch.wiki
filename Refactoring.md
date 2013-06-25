@@ -43,6 +43,15 @@ Compared to Apache CouchDB you can notice that main applications have been moved
 
 Also couchdb has been remaned to `couch` like it should be. 
 
+Applications in detail:
+
+### couch
+
+The supervision tree has been changed:
+
+- applications and main servers are now launched by the release or the supervisor trees and aren't set any more in the ini file.
+- couch s now a real [OTP application](http://www.erlang.org/doc/man/application.html) that can be started via your own Erlang application as a result that the boot is significantly cleaner than the one you have in Apache CouchDB and process are really supervised.
+
 ### couch_httpd
 
 The module modules handling the HTTP API have been extracted and put in their own Erlang applications. The couch_httpd application is started by the release and have its own supervision tree. 
@@ -52,14 +61,6 @@ couch_httpd can be gracefully restarted without stopping the connections. In apa
 the couch_httpd module also replace the mochiweb acceptor loop by its [own](https://github.com/refuge/couch_core/blob/master/apps/couch_httpd/src/couch_httpd_protocol.erl) and is using [ranch](http://github.com/refuge/ranch) for that. This changes has been done to improve the reliability of the HTTP layer under the load resulting in less FDs leaks and a better supervision of the processes.
 
 - The module vhost has been improved to make sure it is correctly started or restarted when the configuration changes
-
-### couchd
-
-The supervision tree has been changed:
-
-- applications and main servers are now launched by the release or the supervisor trees and aren't set any more in the ini file.
-- couch s now a real [OTP application](http://www.erlang.org/doc/man/application.html) that can be started via your own Erlang application as a result that the boot is significantly cleaner than the one you have in Apache CouchDB and process are really supervised.
-
 
 ### couch_changes
 
@@ -87,3 +88,63 @@ Changes from couchdb are:
 - A full applications with its own supervisor distinct from the `couch` application
 - changes needed for the [View Changes](View-Changes) have been added
 - many fixes
+
+
+## rcouch
+
+rcouch allows you to build a fulll [Erlang release (http://www.erlang.org/doc/design_principles/release_structure.html) using rebar:
+
+    ├── CHANGES
+    ├── docs
+    │   ├── CNAME
+    │   ├── ghp-import
+    │   ├── make.bat
+    │   ├── Makefile
+    │   ├── site
+    │   ├── source
+    │   ├── sphinxtogithub.py
+    │   └── sphinxtogithub.pyc
+    ├── ebin
+    │   └── rcouch.app
+    ├── LICENSE
+    ├── Makefile
+    ├── NOTICE
+    ├── pkg.vars.config
+    ├── README.md
+    ├── rebar
+    ├── rebar.config
+    ├── rel
+    │   ├── files
+    │   ├── rcouch.config
+    │   └── reltool.config
+    └── src
+        └── etop_txt.erl
+
+It also allows you to generate the documentation.
+
+Third party applicatios are added to the release by editing the `reltool.config` file. main settings can be changed in the `rcouch.config` file.
+
+If you observe the `files` directory in the `rel` folder, you can also observe that there is no more default.ini. The main configuration has been put in the `couch.ini` file and all the HTTP config in `couch_httpd.ini`  files. The configuration settings can still be  overiden using the ` local.ini` file. This changes allows you to embed couchdb without launching the HTTP api or simply replace it eventually. Each modules can also have optionnaly their own ini file.
+
+    ├── rel
+    │   ├── files
+    │   │   ├── app.config
+    │   │   ├── couch_httpd.ini
+    │   │   ├── couch.ini
+    │   │   ├── empty
+    │   │   ├── erica
+    │   │   ├── erica_exec
+    │   │   ├── local.ini
+    │   │   ├── refuge_logo.png
+    │   │   └── vm.args
+    │   ├── rcouch.config
+    │   └── reltool.config
+
+rcouch ship the couch_core with the following extensions:
+- couch random doc handler
+- couch db updates handler
+- refuge spatial - spatial indexer forked from geocouch
+- erica: a console tools to help you to manage and build your couchapps
+
+rcouch also allows you to build your on packages files.
+
