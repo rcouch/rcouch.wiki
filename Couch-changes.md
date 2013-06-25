@@ -1,4 +1,4 @@
-the changes_modules has been refactored to introduce new features and make it more reusable in your app. The HTTP handling part in particularly has been fully rewritten)
+the changes_modules has been refactored to introduce new features and make it more reusable in your app. The HTTP handling part in particularly has been fully refactored.
 
 New features has also been added:
 
