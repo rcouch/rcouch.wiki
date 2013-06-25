@@ -30,7 +30,7 @@ parameter. For now nested fields are ignored.
     "last_seq":3}
 
 
-    $ curl 'http://localhost:5984/testdb/_changes?include_docs=true&fields=\["f1"\]'
+    $ curl 'http://localhost:5984/testdb/_changes?include_docs=true&fields=["f1"]'
     {"results":[
     {"seq":1,"id":"test","changes":[{"rev":"1-2b23983c05a9ca8015b6ea7bdc1b3478"}],"doc":{"_id":"test","_rev":"1-2b23983c05a9ca8015b6ea7bdc1b3478","f1":1}},
     {"seq":2,"id":"test1","changes":[{"rev":"1-2942771a428c4b45315710db0b6aaa7a"}],"doc":{"_id":"test1","_rev":"1-2942771a428c4b45315710db0b6aaa7a","f1":1}},
