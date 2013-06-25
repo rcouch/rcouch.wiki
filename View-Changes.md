@@ -17,9 +17,7 @@ In extension to the **[view query](http://rcouch.org/docs/api/design.html#queryi
 
 - `view_filter`: a filter function getting the doc. This function can be written in any languages defined in the language property of the design document and supported by the view server. The filter is just like any _changes filter functions and is placed in the filters property of the design document.
 
-
     function change(doc) {
-
     }
 
 
