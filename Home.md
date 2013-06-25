@@ -1,5 +1,3 @@
-Welcome to the rcouch wiki!
-
 # Rcouch ?
 
 Rcouch is an alternative distribution of [Apache CouchDB](http://couchdb.apache.org) based for now on the  1.3 release. The goal of Rcouch is to provides a simple way to customize CouchDB to your needs and easily include it in your own architecture. Today you can embed couchdb in your Erlang Application or add your own extensions to it and deploy a static release on multiple platforms.
