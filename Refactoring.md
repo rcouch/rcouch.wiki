@@ -4,7 +4,7 @@ In Rcouch the source code base of [Apache CouchDB](http://couchdb.apache.org) ha
 
 One of the goal of rcouch is to provide an embedable version of Apache CouchDB in Erlang OTP Applications. To allows it couchdb has been splitted in 2 parts:
 
-- [couch_core](http://github.com/refuge/couch_core], the couchdb core it provides the modules to handle databases, the HTTP, the M/R view enginge and the default couchdb replicator.
+- [couch_core](http://github.com/refuge/couch_core), the couchdb core it provides the modules to handle databases, the HTTP, the M/R view enginge and the default couchdb replicator.
 - [rcouch](http://github.com/refuge/rcouch), which provides not only the files needed to build a full release of rcouch but also the files to create Debian, RPMs, solaris PKG and macosx DMG packages.
 
 Both sources code repositories are built using [rebar](http://github.com/rebar/rebar), an Erlang build tool that makes it easy to compile and test Erlang applications, port drivers and releases.
@@ -157,4 +157,4 @@ rcouch ship the couch_core with the following extensions:
 - refuge spatial - spatial indexer forked from geocouch
 - erica: a console tools to help you to manage and build your couchapps
 
-rcouch also allows you to build your on packages files.
+rcouch also allows you to build your own packages files.
