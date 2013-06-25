@@ -29,7 +29,13 @@ http://www.erlang.org/doc/apps/reltool/) and [rebar](https://github.com/rebar/re
 
 - [View-based replication](wiki/Replication-with-view-changes) - You can incrementally replication your document using a view to filter them. This replication is based on the view changes
 
-- [Include deleted documents in view results](wiki/View-Deleted-Documents) 
+- [Include deleted documents in view results](wiki/View-Deleted-Documents)
+
+- [Validate documents on read](Validate-documents-on-read) -  Validate if the document can be read by the current user.
+
+- [Write-only databases](Write-only-databases) - Only admins and some readers are able to read a database.
+
+- [Filter returned fields in changes results](wiki/couch_changes) 
 
 - Some [Optimisations and internal changes](wiki/Source-Code-Changes) in the source code. This changes has been added upon the time to fix issues or optimize some processing based on the user and customers feedback.
 
