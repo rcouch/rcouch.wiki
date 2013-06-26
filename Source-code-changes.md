@@ -6,7 +6,7 @@ Instead of using a driver, rcouch is using a [NIF](http://www.erlang.org/doc/tut
 
 ## Changes in core
 
-- Remove the ref counting coded that used process links and a gen_server 
+- Remove the ref counting code that used process links and a gen_server 
   to manage when databases are idle. This is important ground work for the refactoring of couch_server which relies on having a sane interface to managing database. 
 - Backport from BigCouch that changes the behaviour of couch_server to 
   be more performant as well as be more robust under heavyload. 
