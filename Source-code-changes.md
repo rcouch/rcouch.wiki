@@ -2,7 +2,7 @@ Apart changes documented in the [refactoring](refactoring) page, the couch_core 
 
 ## couch_collate nif
 
-Instead of using a driver, couchdb is using a [NIF](http://www.erlang.org/doc/tutorial/nif.html) to handle the collation. [couch_collate](https://github.com/refuge/couch_core/blob/master/apps/couch/c_src/couch_collate/couch_collate.c) (and it's [erlang part](https://github.com/refuge/couch_core/blob/master/apps/couch/src/couch_collate.erl)) is replacing the couchdb driver and couch_ejson_compare
+Instead of using a driver, rcouch is using a [NIF](http://www.erlang.org/doc/tutorial/nif.html) to handle the collation. [couch_collate](https://github.com/refuge/couch_core/blob/master/apps/couch/c_src/couch_collate/couch_collate.c) (and it's [erlang part](https://github.com/refuge/couch_core/blob/master/apps/couch/src/couch_collate.erl)) is replacing the couchdb driver and couch_ejson_compare
 
 ## Changes in core
 
