@@ -9,6 +9,20 @@ This change is especially important for the replication, since filtered replicat
 
 ## Usage
 
+To enable the view changes, you need to add the `"seq_indexed": true` option to the `options` property in the design document:
+
+    {
+      "_id": "_design/ddoc",
+      "language": "javascript",
+
+       ...
+
+      "options": { 
+         "seq_indexed": true, 
+         "include_deleted": true 
+      } 
+    }
+
 Getting view changes will be done on the URL `/<db>/_changes?filter=_view&view=<dname>/<viewname>`.
 
 This handler is replacing the current one in CouchDB and is using real view results.
