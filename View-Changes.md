@@ -42,5 +42,10 @@ So, a typical changes call would look like this:
 
       "filter": {
          "filtername": "function(doc) { return true;}"
-      }
+      },
+
+      "options": { 
+         "seq_indexed": true, 
+         "include_deleted": true 
+      } 
     }
