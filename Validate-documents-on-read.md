@@ -6,7 +6,7 @@ ex:
 
     function(doc, userCtx) {
         if ((typeof doc.name !== 'undefined') && (doc.name != userCtx.name)) {
-            throw({unauthorized: doc.name + ' cannnot read ' + doc._id});
+            throw({unauthorized: userCtx.name + ' cannnot read ' + doc._id});
         }
     }
 
