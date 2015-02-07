@@ -4,7 +4,7 @@ rcouch version 1.2.x introduces a new hook mechanism in preview. Each module can
 
 ## Example: 
 
-[couch_users_db.erl](https://github.com/rcouch/rcouch/blob/master/apps/couch_users_db.erl) is an example how the hook mechanisme can be used.
+[couch_users_db.erl](https://github.com/rcouch/rcouch/blob/master/apps/couch/src/couch_users_db.erl) is an example how the hook mechanisme can be used.
 
 ## API
 
@@ -21,7 +21,6 @@ rcouch version 1.2.x introduces a new hook mechanism in preview. Each module can
 
 * `after_doc_read(Doc, Db) -> Doc2` : sent after a doc has been read from the filesystem
 * `before_doc_update(Doc, Db) -> Doc2` : sent before updating the document. Useful to modify the document before updating it to the filesystem.
-
 
 
 
