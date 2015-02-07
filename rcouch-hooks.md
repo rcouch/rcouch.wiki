@@ -8,8 +8,10 @@ rcouch version 1.2.x introduces a new hook mechanism in preview. Each module can
 
 ## API
 
-   couch_hooks:add(Hook, DbName, Module, Function, Priority)
-   couch_hooks:delete(Hook, DbName, Module, Function, Priority)
+Functions to register the hooks:
+
+    couch_hooks:add(Hook, DbName, Module, Function, Priority)
+    couch_hooks:delete(Hook, DbName, Module, Function, Priority)
 
 * `Hook = atom()` : name of the event (see below).
 * `Host = string() | binary() |'*'` : name of the database or the atom `'*'` for all.
