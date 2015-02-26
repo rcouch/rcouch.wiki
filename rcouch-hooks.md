@@ -23,6 +23,10 @@ Functions to register the hooks:
 
 * `after_doc_read(Doc, Db) -> Doc2` : sent after a doc has been read from the filesystem
 * `before_doc_update(Doc, Db) -> Doc2` : sent before updating the document. Useful to modify the document before updating it to the filesystem.
-
+* `db_updated(DbName) -> ok`: sent when a database is updated
+* `ddoc_updated(DbName, DDocId) -> ok`: when a design document is updated
+* `db_created(DbName) -> ok`: Sent when a database is created
+* `db_deleted(DbName) -> ok`: Sent when a database is deleted
+* `db_compacted(DbName) -> ok`: Sent when a database is compacted
 
 
