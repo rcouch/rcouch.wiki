@@ -14,7 +14,7 @@ Functions to register the hooks:
     couch_hooks:delete(Hook, DbName, Module, Function, Priority)
 
 * `Hook = atom()` : name of the event (see below).
-* `Host = string() | binary() |'*'` : name of the database or the atom `'*'` for all.
+* `DbName = string() | binary() |'*'` : name of the database or the atom `'*'` for all.
 * `Module = atom()` : module to call. can be `undefined` 
 * `Function = atom()` : function to call
 * `Priority = integer()` :  determine in which order the hooks are run (when several hooks are defined for the same event). Useful if you want to chain some hooks.
